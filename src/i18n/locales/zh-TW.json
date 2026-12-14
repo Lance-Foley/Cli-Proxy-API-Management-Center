@@ -846,7 +846,7 @@
     "other_login_methods": "其他登入方式",
     "codex_oauth_title": "ChatGPT (Codex) OAuth",
     "codex_oauth_button": "使用 ChatGPT 登入",
-    "codex_oauth_hint": "透過 OAuth 流程登入 ChatGPT 帳號，自動取得並儲存驗證檔案，用於 Codex（GPT）模型。",
+    "codex_oauth_hint": "透過 OAuth 流程登入 ChatGPT 帳號，自動取得並儲存驗證檔案，用於 Codex (GPT) 模型。",
     "codex_oauth_url_label": "授權連結:",
     "codex_open_link": "開啟連結",
     "codex_copy_link": "複製連結",
